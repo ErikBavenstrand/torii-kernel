@@ -50,9 +50,10 @@ every game.
 > [!NOTE]
 > **Tested on:** a black Omega DE, Revision B (LX16 FPGA, firmware 7). That's
 > the cart Torii is developed and checked on, and where it's known to be safe.
-> Other revisions, such as Revision A (LX9) or the blue EZODE-B, may well work,
-> but haven't been tested. Torii won't write FPGA firmware to a board it doesn't
-> recognise. Info → About shows which board you have.
+> The older black Revision A (LX9) doesn't work at the moment: installing Torii
+> on it has given a black screen. The blue Omega DE B (EZODE-B) is a different
+> board and isn't supported. Don't install Torii on it, as it could overwrite
+> the cart's own kernel.
 
 <table>
   <tr>
